@@ -3,8 +3,8 @@ import LocationCheck from '@/components/LocationCheck';
 import QRCodeScanner from '@/components/QRCodeScanner';
 import DynamicQR from '@/components/DynamicQR';
 
-const LAB_LAT = 13.032518;
-const LAB_LNG = 77.593834;
+const LAB_LAT = 13.03259317638415;
+const LAB_LNG = 77.59256654710273;
 
 const ScanPage: React.FC = () => {
   const [geoStatus, setGeoStatus] = useState<boolean>(false);

@@ -12,6 +12,7 @@
     "@tensorflow/tfjs": "^4.22.0",
     "face-api.js": "^0.22.2",
     "html5-qrcode": "^2.3.8",
+    "mongoose": "^8.18.1",
     "next": "15.3.4",
     "qrcode": "^1.5.4",
     "qrcode.react": "^4.2.0",
